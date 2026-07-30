@@ -1,0 +1,6 @@
+{
+  "name": "FirePlay Esports",
+  "description": "Independent esports tournament platform for custom-room matches with real-time brackets, wallet management, room credentials, and admin portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
